@@ -81,7 +81,7 @@ You may wonder why the music in each tower does not play. This is because of cop
 | ----------- | --------------------------------------------------------------------- | ------------ |
 | F1-F2       | ParagonX9 - Chaoz Twilight                                            | CC BY-SA 3.0 |
 | F3-F5       | Helblinde - Lost in Singularity                                       | CC BY 3.0    |
-| F6-F7       | [[A Tale of Eternity](https://www.newgrounds.com/audio/listen/1330418)](https://www.newgrounds.com/audio/listen/1330418) | CC BY 3.0    |
+| F6-F7       | [A Tale of Eternity](https://www.newgrounds.com/audio/listen/1330418) | CC BY 3.0    |
 | F8-F9       | Helblinde - Mortal Coil                                               | CC BY-ND 3.0 |
 | F10 Inside  | Sewerslvt - Kawaii Razor Blades (feat. yandere)                       | CC BY 4.0    |
 | F10 Outside | Sewerslvt - Restlessness                                              | CC BY 4.0    |
