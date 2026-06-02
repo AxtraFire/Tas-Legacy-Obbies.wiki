@@ -108,6 +108,13 @@ You may wonder why the music in each tower does not play. This is because of cop
 | F1-F3   | Kevin Macleod - Pamgaea           | CC BY 4.0 |
 | F4-F5   | Kevin Macleod - Exit the Permises | CC BY 4.0 |
 | F6-F7   | Kevin Macleod - Furious Freak     | CC BY 4.0 |
+## Steeple of Nano Banana
+| Section | Music                                  | License      |
+| ------- | -------------------------------------- | ------------ |
+| F1      | Kubbi - Vitamin B12                    | CC BY-SA 4.0 |
+| F2      | Kubbi - Seahorse Dreams                | CC BY-SA 4.0 |
+| F3      | Kubbi - Up In My Jam (All Of A Sudden) | CC BY-SA 4.0 |
+| F4-F5   | Kubbi - The See-Through Zone           | CC BY-SA 4.0 |
 # Obbies
 ## Wood and Steel
 | Section | Music             | License      |
